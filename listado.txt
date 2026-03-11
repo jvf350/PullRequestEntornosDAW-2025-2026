@@ -8,3 +8,4 @@ Alumnado (Apellidos, Nombre):
 -Martínez Ruiz, Antonio Jesús
 -Ventura Fernández, Pilar
 -Lao Leiva, Héctor
+-Gemar García, Javier
